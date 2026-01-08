@@ -1,0 +1,51 @@
+D:\VS\inss\bin\Debug\net8.0-windows\inss.exe
+D:\VS\inss\bin\Debug\net8.0-windows\inss.deps.json
+D:\VS\inss\bin\Debug\net8.0-windows\inss.runtimeconfig.json
+D:\VS\inss\bin\Debug\net8.0-windows\inss.dll
+D:\VS\inss\bin\Debug\net8.0-windows\inss.pdb
+D:\VS\inss\obj\Debug\net8.0-windows\inss.Form1.resources
+D:\VS\inss\obj\Debug\net8.0-windows\inss.Properties.Resources.resources
+D:\VS\inss\obj\Debug\net8.0-windows\inss.csproj.GenerateResource.cache
+D:\VS\inss\obj\Debug\net8.0-windows\inss.GeneratedMSBuildEditorConfig.editorconfig
+D:\VS\inss\obj\Debug\net8.0-windows\inss.AssemblyInfoInputs.cache
+D:\VS\inss\obj\Debug\net8.0-windows\inss.AssemblyInfo.cs
+D:\VS\inss\obj\Debug\net8.0-windows\inss.csproj.CoreCompileInputs.cache
+D:\VS\inss\obj\Debug\net8.0-windows\inss.dll
+D:\VS\inss\obj\Debug\net8.0-windows\refint\inss.dll
+D:\VS\inss\obj\Debug\net8.0-windows\inss.pdb
+D:\VS\inss\obj\Debug\net8.0-windows\inss.genruntimeconfig.cache
+D:\VS\inss\obj\Debug\net8.0-windows\ref\inss.dll
+E:\Curso\2 Modulo\inss\bin\Debug\net8.0-windows\inss.exe
+E:\Curso\2 Modulo\inss\bin\Debug\net8.0-windows\inss.deps.json
+E:\Curso\2 Modulo\inss\bin\Debug\net8.0-windows\inss.runtimeconfig.json
+E:\Curso\2 Modulo\inss\bin\Debug\net8.0-windows\inss.dll
+E:\Curso\2 Modulo\inss\bin\Debug\net8.0-windows\inss.pdb
+E:\Curso\2 Modulo\inss\obj\Debug\net8.0-windows\inss.Form1.resources
+E:\Curso\2 Modulo\inss\obj\Debug\net8.0-windows\inss.Properties.Resources.resources
+E:\Curso\2 Modulo\inss\obj\Debug\net8.0-windows\inss.csproj.GenerateResource.cache
+E:\Curso\2 Modulo\inss\obj\Debug\net8.0-windows\inss.GeneratedMSBuildEditorConfig.editorconfig
+E:\Curso\2 Modulo\inss\obj\Debug\net8.0-windows\inss.AssemblyInfoInputs.cache
+E:\Curso\2 Modulo\inss\obj\Debug\net8.0-windows\inss.AssemblyInfo.cs
+E:\Curso\2 Modulo\inss\obj\Debug\net8.0-windows\inss.csproj.CoreCompileInputs.cache
+E:\Curso\2 Modulo\inss\obj\Debug\net8.0-windows\inss.dll
+E:\Curso\2 Modulo\inss\obj\Debug\net8.0-windows\refint\inss.dll
+E:\Curso\2 Modulo\inss\obj\Debug\net8.0-windows\inss.pdb
+E:\Curso\2 Modulo\inss\obj\Debug\net8.0-windows\inss.genruntimeconfig.cache
+E:\Curso\2 Modulo\inss\obj\Debug\net8.0-windows\ref\inss.dll
+F:\Curso\2 Modulo\inss\bin\Debug\net8.0-windows\inss.exe
+F:\Curso\2 Modulo\inss\bin\Debug\net8.0-windows\inss.deps.json
+F:\Curso\2 Modulo\inss\bin\Debug\net8.0-windows\inss.runtimeconfig.json
+F:\Curso\2 Modulo\inss\bin\Debug\net8.0-windows\inss.dll
+F:\Curso\2 Modulo\inss\bin\Debug\net8.0-windows\inss.pdb
+F:\Curso\2 Modulo\inss\obj\Debug\net8.0-windows\inss.Form1.resources
+F:\Curso\2 Modulo\inss\obj\Debug\net8.0-windows\inss.Properties.Resources.resources
+F:\Curso\2 Modulo\inss\obj\Debug\net8.0-windows\inss.csproj.GenerateResource.cache
+F:\Curso\2 Modulo\inss\obj\Debug\net8.0-windows\inss.GeneratedMSBuildEditorConfig.editorconfig
+F:\Curso\2 Modulo\inss\obj\Debug\net8.0-windows\inss.AssemblyInfoInputs.cache
+F:\Curso\2 Modulo\inss\obj\Debug\net8.0-windows\inss.AssemblyInfo.cs
+F:\Curso\2 Modulo\inss\obj\Debug\net8.0-windows\inss.csproj.CoreCompileInputs.cache
+F:\Curso\2 Modulo\inss\obj\Debug\net8.0-windows\inss.dll
+F:\Curso\2 Modulo\inss\obj\Debug\net8.0-windows\refint\inss.dll
+F:\Curso\2 Modulo\inss\obj\Debug\net8.0-windows\inss.pdb
+F:\Curso\2 Modulo\inss\obj\Debug\net8.0-windows\inss.genruntimeconfig.cache
+F:\Curso\2 Modulo\inss\obj\Debug\net8.0-windows\ref\inss.dll
